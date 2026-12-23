@@ -26,9 +26,9 @@
 | **공문 통역사** | 공문서를 법정 서식 규칙과 국립국어원 '다듬은 말'로 검수하는 MCP 서버 | [코드](https://github.com/kanghyun-park/gongmun-mcp) · [체험하기](https://kanghyun-park.github.io/gongmun-mcp/) |
 | **안전작업허가 검토관** | 정비·화기작업 허가 신청을 법령 근거로 검토하는 로컬 LLM 에이전트. 3인 팀에서 데이터 분석, 모델 설계 등 개발 전반에 참여 | [코드](https://github.com/kanghyun-park/permit-review-agent) |
 | **MetalScope** | CNN과 ViT 2단계로 철강 표면 결함을 찾는 데스크톱 앱. 캡스톤디자인 팀에서 데이터 분석, 모델 설계 등 개발 전반에 참여 | [코드](https://github.com/kanghyun-park/MetalScope) |
-| **야간 공유주차장 분석** | 창원시 공공데이터로 밤에 비는 주차장을 찾아 주차난이 큰 동네와 잇는 분석. 빅데이터 공모대회 대상, 3인 팀 | [소개](https://github.com/kanghyun-park/changwon-night-parking) |
-| **태양광 발전량 예측** | 전국 발전소 253곳의 다음 날 시간별 발전량 예측. 2026 OIBC 빅데이터 챌린지 참가, 팀 | [코드](https://github.com/kanghyun-park/oibc-2026-solar-forecast) |
-| **프레스 공정 이물 검사** | 결함 사진 10장으로 금형 위의 작은 금속 이물을 찾는 알고리즘. 경남 산업 인공지능 경진대회 참가 | [코드](https://github.com/kanghyun-park/press-scrap-inspection) |
+| **야간 공유주차장 분석** | 창원시 공공데이터로 밤에 비는 주차장을 찾아 주차난이 큰 동네와 잇는 분석. 빅데이터 공모대회 대상. 기획, 분석, 모델 구현 담당 | [코드](https://github.com/kanghyun-park/changwon-night-parking) |
+| **태양광 발전량 예측** | 전국 발전소 253곳의 다음 날 시간별 발전량 예측. 2026 OIBC 빅데이터 챌린지 참가. 기획, 모델 설계와 구현 담당 | [코드](https://github.com/kanghyun-park/oibc-2026-solar-forecast) |
+| **프레스 공정 이물 검사** | 결함 사진 10장으로 금형 위의 작은 금속 이물을 찾는 알고리즘. 경남 산업 인공지능 경진대회 참가. 기획, 분석, 구현 담당 | [코드](https://github.com/kanghyun-park/press-scrap-inspection) |
 
 ## 수상 · 자격
 
