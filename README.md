@@ -13,7 +13,7 @@
 
 ## 연구
 
-**Electrocardiogram foundation model calibration with mixup and exponential moving average for left ventricular systolic dysfunction in left bundle branch block**
+**Electrocardiogram foundation model calibration with mixup and exponential moving average for left ventricular systolic dysfunction in left bundle branch block**<br>
 공동 제1저자 · 논문 심사 중 (Under review)
 
 좌각차단 환자의 심전도로 좌심실 수축기능저하를 찾는 연구입니다. 심전도 파운데이션 모델을 미세조정할 때 mixup과 EMA가 예측 확률의 정확도에 주는 영향을 두 병원 데이터로 평가했습니다.
