@@ -23,8 +23,8 @@
 | 프로젝트 | 설명 | 링크 |
 |---|---|---|
 | **공문 통역사** | 공문서를 법정 서식 규칙과 국립국어원 '다듬은 말'로 검수하는 MCP 서버 | [코드](https://github.com/kanghyun-park/gongmun-mcp) · [체험하기](https://kanghyun-park.github.io/gongmun-mcp/) |
-| **안전작업허가 검토관** | 정비·화기작업 허가 신청을 법령 근거로 검토하는 로컬 LLM 에이전트. 3인 팀에서 데이터 분석, 모델 설계 등 개발 전반에 참여 | [코드](https://github.com/juhwanseok/permit-review-agent) |
-| **MetalScope** | CNN과 ViT 2단계로 철강 표면 결함을 찾는 데스크톱 앱. 캡스톤디자인 팀에서 데이터 분석, 모델 설계 등 개발 전반에 참여 | [코드](https://github.com/juhwanseok/MetalScope) |
+| **안전작업허가 검토관** | 정비·화기작업 허가 신청을 법령 근거로 검토하는 로컬 LLM 에이전트. 3인 팀에서 데이터 분석, 모델 설계 등 개발 전반에 참여 | [코드](https://github.com/kanghyun-park/permit-review-agent) |
+| **MetalScope** | CNN과 ViT 2단계로 철강 표면 결함을 찾는 데스크톱 앱. 캡스톤디자인 팀에서 데이터 분석, 모델 설계 등 개발 전반에 참여 | [코드](https://github.com/kanghyun-park/MetalScope) |
 
 ## 수상 · 자격
 
