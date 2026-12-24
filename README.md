@@ -30,8 +30,8 @@
 | **태양광 발전량 예측** | 전국 발전소 253곳의 다음 날 시간별 발전량 예측. 2026 OIBC 빅데이터 챌린지 참가. 기획, 모델 설계와 구현 담당 | [코드](https://github.com/kanghyun-park/oibc-2026-solar-forecast) |
 | **프레스 공정 이물 검사** | 결함 사진 10장으로 금형 위의 작은 금속 이물을 찾는 알고리즘. 경남 산업 인공지능 경진대회 참가. 기획, 분석, 구현 담당 | [코드](https://github.com/kanghyun-park/press-scrap-inspection) |
 | **위성 영상 비 예측** | 천리안위성 영상으로 1시간 뒤 창원의 비를 예측하는 CNN, CNN-LSTM 비교 실험. 딥러닝 수업 개인 프로젝트 | [코드](https://github.com/kanghyun-park/changwon-rain-nowcast) |
-| **음성 잡음 제거** | 위너 필터의 잡음 추정을 개선하고 음성 960개로 평가. 신호처리 수업 4인 팀에서 개선 필터 구현과 평가 담당 | [코드](https://github.com/kanghyun-park/speech-noise-reduction) |
-| **누비자 재배치 분석** | 창원 공영자전거 이용 기록 419만 건으로 불균형을 진단하고 재배치 동선을 비교. 경상남도 빅데이터 활용 공모전 참가. 기획, 분석, 구현 담당 | [코드](https://github.com/kanghyun-park/nubija-bike-rebalancing) |
+| **음성 잡음 제거** | 위너 필터의 잡음 추정을 개선하고 음성 960개로 평가. 신호처리 수업 팀 프로젝트. 기획, 구현, 평가 전부 담당 | [코드](https://github.com/kanghyun-park/speech-noise-reduction) |
+| **누비자 재배치 분석** | 창원 공영자전거 이용 기록 419만 건으로 불균형을 진단하고 재배치 동선을 비교. 경상남도 빅데이터 활용 공모전 참가. 기획, 분석, 구현 전부 담당 | [코드](https://github.com/kanghyun-park/nubija-bike-rebalancing) |
 
 ## 수상 · 자격
 
